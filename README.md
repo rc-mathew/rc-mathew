@@ -24,10 +24,9 @@
 
 ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (University of Huddersfield). AI Engineer Intern at **Rubixe**.
 
-**Latest:** [Deep Learning Fraud Detection](https://github.com/rc-mathew/deep-learning-fraud-detection): transformer, graph and anomaly models benchmarked against XGBoost on a time split, with a cost-based threshold ([live demo](https://rc-mathew-fraud-detection.streamlit.app)). Before that, [Agentic Lending Policy RAG](https://github.com/rc-mathew/agentic-lending-policy-rag) ([live demo](https://lending-policy-assistant.streamlit.app)).
+**Latest:** [UPI Transaction Categoriser](https://github.com/rc-mathew/upi-transaction-categoriser-qlora): Qwen2.5 1.5B fine-tuned with QLoRA to turn raw Indian bank narrations into structured fields, running on a laptop CPU at no API cost ([model on Hugging Face](https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b)). Before that, [Deep Learning Fraud Detection](https://github.com/rc-mathew/deep-learning-fraud-detection) ([live demo](https://rc-mathew-fraud-detection.streamlit.app)) and [Agentic Lending Policy RAG](https://github.com/rc-mathew/agentic-lending-policy-rag) ([live demo](https://lending-policy-assistant.streamlit.app)).
 
 **Now building**
-- QLoRA transaction categoriser (fine-tuned small LLM)
 - Banking risk agent (multi-agent, MCP, guardrails, evals in CI)
 
 ## Tech stack
@@ -51,6 +50,17 @@ ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (Univ
 ## Featured work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/rc-mathew/upi-transaction-categoriser-qlora">UPI Transaction Categoriser (QLoRA)</a> · <a href="https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b">model</a></h3>
+      Turns raw Indian bank and UPI narrations into category, merchant, channel and P2M/P2P, with 20 categories built for cash-flow underwriting. Qwen2.5 1.5B fine-tuned with QLoRA (Unsloth, Kaggle T4) on 24K synthetic narrations, scored on a 217-row hand-labelled test set against TF-IDF and Gemini few-shot. Macro-F1 0.92 vs Gemini's 0.95, ahead of Gemini on real Federal Bank layouts (29 vs 25 of 35), served as a 4-bit GGUF with Ollama on an 8 GB laptop CPU at 3.7 s per transaction, ₹0 and no data leaving the machine.<br/><br/>
+      <img src="https://img.shields.io/badge/QLoRA-ff6f00?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Unsloth%20%2B%20TRL-orange?style=flat-square"/>
+      <img src="https://img.shields.io/badge/GGUF%20%2B%20Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Hugging%20Face-ffd21e?style=flat-square&logo=huggingface&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Fine--tuning%20%2B%20Evals-8b5cf6?style=flat-square"/>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/rc-mathew/deep-learning-fraud-detection">Deep Learning Fraud Detection</a> · <a href="https://rc-mathew-fraud-detection.streamlit.app">live demo</a></h3>
