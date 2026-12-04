@@ -24,10 +24,7 @@
 
 ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (University of Huddersfield). AI Engineer Intern at **Rubixe**.
 
-**Latest:** [UPI Transaction Categoriser](https://github.com/rc-mathew/upi-transaction-categoriser-qlora): Qwen2.5 1.5B fine-tuned with QLoRA to turn raw Indian bank narrations into structured fields, running on a laptop CPU at no API cost ([model on Hugging Face](https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b)). Before that, [Deep Learning Fraud Detection](https://github.com/rc-mathew/deep-learning-fraud-detection) ([live demo](https://rc-mathew-fraud-detection.streamlit.app)) and [Agentic Lending Policy RAG](https://github.com/rc-mathew/agentic-lending-policy-rag) ([live demo](https://lending-policy-assistant.streamlit.app)).
-
-**Now building**
-- Banking risk agent (multi-agent, MCP, guardrails, evals in CI)
+**Latest:** [Banking Risk Agent](https://github.com/rc-mathew/banking-risk-agent) ([live demo](https://banking-risk-agent.streamlit.app)): a multi-agent credit and fraud review system that uses my four earlier models as MCP tools, with human review, PII masking and prompt-injection defence. Before that, [UPI Transaction Categoriser](https://github.com/rc-mathew/upi-transaction-categoriser-qlora): Qwen2.5 1.5B fine-tuned with QLoRA to turn raw Indian bank narrations into structured fields, running on a laptop CPU at no API cost ([model on Hugging Face](https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b)), [Deep Learning Fraud Detection](https://github.com/rc-mathew/deep-learning-fraud-detection) ([live demo](https://rc-mathew-fraud-detection.streamlit.app)) and [Agentic Lending Policy RAG](https://github.com/rc-mathew/agentic-lending-policy-rag) ([live demo](https://lending-policy-assistant.streamlit.app)).
 
 ## Tech stack
 
@@ -43,6 +40,9 @@ ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (Univ
 <img src="https://img.shields.io/badge/AWS%20EKS-ff9900?style=flat-square&logo=amazoneks&logoColor=white"/>
 <img src="https://img.shields.io/badge/LLMs%20%2B%20RAG-8b5cf6?style=flat-square"/>
 <img src="https://img.shields.io/badge/LangGraph-1c3c3c?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-6e56cf?style=flat-square"/>
+<img src="https://img.shields.io/badge/Gemini-8e75b2?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-ff4b4b?style=flat-square&logo=streamlit&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jupyter-f37626?style=flat-square&logo=jupyter&logoColor=white"/>
 
 </div>
@@ -50,6 +50,18 @@ ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (Univ
 ## Featured work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/rc-mathew/banking-risk-agent">Banking Risk Agent (multi-agent)</a> · <a href="https://banking-risk-agent.streamlit.app">live demo</a></h3>
+      A LangGraph coordinator routes loan applications, transactions, statements and documents to Fraud and Credit sub-agents, which call four models from my earlier projects as MCP tool servers: the XGBoost credit model, the transformer + GNN fraud model with a fraud graph, the QLoRA categoriser and the lending-policy RAG. Gemini plans and explains; hard rules in code decide (FOIR limits, approvals only for a Low credit band). Payslips and statements are read with local Tesseract OCR and masked with Presidio before any prompt (0 of 7 leak cases). Prompt injection screen and a policy critic (8 of 8 attacks blocked), human review with reason codes for every decline or block, 15/15 recommendations, 54/54 document fields, fallback model on Gemini failure, evals in GitHub Actions.<br/><br/>
+      <img src="https://img.shields.io/badge/LangGraph-1c3c3c?style=flat-square&logo=langchain&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MCP%20tools-6e56cf?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Presidio%20%2B%20Tesseract-2ea44f?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Human--in--the--loop-8b5cf6?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Evals%20in%20CI-2088ff?style=flat-square&logo=githubactions&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Streamlit-ff4b4b?style=flat-square&logo=streamlit&logoColor=white"/>
+    </td>
+  </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/rc-mathew/upi-transaction-categoriser-qlora">UPI Transaction Categoriser (QLoRA)</a> · <a href="https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b">model</a></h3>
