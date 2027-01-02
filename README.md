@@ -22,7 +22,7 @@
 
 ## About
 
-ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (University of Huddersfield). AI Engineer Intern at **Rubixe**.
+ML engineer for credit and fraud risk, Bengaluru. MSc Financial Technology (University of Huddersfield). Completed an 8-month AI/ML engineering internship at **Rubixe** (Apr–Dec 2026). Open to junior AI engineer and forward deployed engineer roles.
 
 **Latest:** [Banking Risk Agent](https://github.com/rc-mathew/banking-risk-agent) ([live demo](https://banking-risk-agent.streamlit.app)): a multi-agent credit and fraud review system that uses my four earlier models as MCP tools, with human review, PII masking and prompt-injection defence. Before that, [UPI Transaction Categoriser](https://github.com/rc-mathew/upi-transaction-categoriser-qlora): Qwen2.5 1.5B fine-tuned with QLoRA to turn raw Indian bank narrations into structured fields, running on a laptop CPU at no API cost ([model on Hugging Face](https://huggingface.co/rc-mathew/upi-transaction-categoriser-qwen2.5-1.5b)), [Deep Learning Fraud Detection](https://github.com/rc-mathew/deep-learning-fraud-detection) ([live demo](https://rc-mathew-fraud-detection.streamlit.app)) and [Agentic Lending Policy RAG](https://github.com/rc-mathew/agentic-lending-policy-rag) ([live demo](https://lending-policy-assistant.streamlit.app)).
 
